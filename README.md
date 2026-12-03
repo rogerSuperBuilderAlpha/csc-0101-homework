@@ -2,14 +2,34 @@
 
 Parent homework repository for CSC-0101 Algorithms & Data Structures, Hult International Business School, Boston, Spring 2027. Professor Roger Hunt.
 
-All homework is submitted on GitHub from a fork of this repository.
+This repository is the public template students copy from. Homework itself is not submitted here. Each student keeps homework in their own private repository and invites Professor Roger Hunt as a collaborator.
+
+Do not fork this repository. A fork of a public repository is public.
+
+## Set up your private repository
+
+1. On GitHub, create a new repository and set it to **Private**.
+2. Copy the starter files from this parent repository into your private repository.
+
+   In the browser: on this repository, click **Code**, then **Download ZIP**. Unzip it, then in your private repository use **Add file**, then **Upload files**.
+
+   Or with git, after you have created the empty private repository:
+
+   ```bash
+   git clone https://github.com/rogerSuperBuilderAlpha/csc-0101-homework.git my-homework
+   cd my-homework
+   git remote remove origin
+   git remote add origin https://github.com/<your-github-username>/<your-private-repo>.git
+   git push -u origin main
+   ```
+
+3. Invite Professor Roger Hunt as a collaborator. His GitHub username is `rogerSuperBuilderAlpha`. In your private repository, open **Settings**, then **Collaborators**, then **Add people**, and enter that username. He has to accept the invitation before he can see the repository.
 
 ## How to submit
 
-1. Fork this repository to your own GitHub account.
-2. In your fork, put your work in `students/<your-github-username>/class-XX/`. Use two digits: `class-01`, `class-02`, and so on.
-3. Open a pull request from your fork to this repository.
-4. The pull request is due at the start of the class on that topic. Take-Home 1 is posted before Class 1 (Wednesday, January 20, 2027).
+1. Put each take-home in `class-XX/` at the top of your private repository. Use two digits: `class-01`, `class-02`, and so on.
+2. Copy the files in `templates/` into that class folder and fill them in.
+3. Push the folder before the start of the class on that topic. Take-Home 1 is posted before Class 1 (Wednesday, January 20, 2027).
 
 Each class folder holds the four parts of that take-home:
 
@@ -21,21 +41,35 @@ Each class folder holds the four parts of that take-home:
 | `big_o.md` | Big-O time and Big-O space for both solutions. |
 | `flowchart.md` | A mermaid flowchart of the brute-force solution, with failure points tagged F1, F2, F3. |
 
-The paper handed out in class is the worksheet you work on. The submission is the pull request.
+The paper handed out in class is the worksheet you work on. The submission is the class folder in your private repository.
 
 ## Running capstone: a pull request to pyphi
 
 Starting in Class 1, open a pull request to the open-source pyphi repository, [wmayner/pyphi](https://github.com/wmayner/pyphi), and keep it going through the term.
 
-In every pull request you open to this homework repository, state the current status of your pyphi pull request and include the link. Say whether it is not opened yet, opened, under review, changes requested, or merged, and what changed since your last homework pull request.
-
-Keep the same note in `students/<your-github-username>/pyphi-status.md`.
+Each time you submit a take-home, update `pyphi-status.md` in your private repository. State the current status of your pyphi pull request and include the link. Say whether it is not opened yet, opened, under review, changes requested, or merged, and what changed since your last take-home.
 
 ## Extra-credit capstone: a paper
 
 Start writing a paper on any topic from the algorithmacy research repository, [algorithmacy-lab](https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab). Prepare it for submission to an undergraduate conference, a journal, the [Algorithmacy conference](https://algorithmacy.org), or arXiv.
 
-Put the draft in `students/<your-github-username>/extra-credit-paper/`.
+Put the draft in `extra-credit-paper/` in your private repository.
+
+## Folder layout in your private repository
+
+```
+class-01/
+  writeup.md
+  brute_force.py
+  optimized.py
+  big_o.md
+  flowchart.md
+class-02/
+  ...
+pyphi-status.md
+extra-credit-paper/
+templates/
+```
 
 ## Take-home problems
 
